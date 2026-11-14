@@ -5,7 +5,7 @@ environment, with inference planned on a Raspberry Pi gateway.
 
 ## Status
 
-The current branch includes a [SmartHome laboratory](docs/smarthome-laboratory.md)
+The repository includes a [SmartHome laboratory](docs/smarthome-laboratory.md)
 based on the supplied engineering-project material: an approximate interactive floor
 plan, device controls, four bounded scenarios, multiple simulated nodes, telemetry,
 and JSON/CSV experiment exports. All nodes remain simulated. A separate
