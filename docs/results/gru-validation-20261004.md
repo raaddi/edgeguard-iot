@@ -21,7 +21,7 @@ otwarcia. To obserwacja pilota, nie dowód jednej przyczyny słabości GRU.
   podczas ich wykonywania powstawały pliki diagnostyki, wykresów i instrukcji.
   Kod treningu, symulatora i kalibracji pozostał bez zmian. Czysty commit
   powtórzenia diagnostyki nie zmienia tej informacji o źródłach.
-- Manifest odtworzonego GRU SHA-256:
+- Manifest odtworzonego modelu GRU SHA-256:
   `125db06a09c58b409f3ef06c63867131c4a04a21164108b3d791cd0eeb97aca9`.
   Manifest porównania SHA-256:
   `c78ae55d0dc9d122d91ad3b9699e8358b596ccf25db6582c4a1bd5bccb3d421e`.
