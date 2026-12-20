@@ -12,7 +12,7 @@ otwarcia. To obserwacja pilota, nie dowód jednej przyczyny słabości GRU.
 - Raport: `experiments/runs/diagnostics-20261004-verified/report.json`.
   SHA-256: `a5fba4b8cdc2af16a1096f6f978cc9f4b90b0b02d40306bff1eca11c0c33e149`.
 - Powtórzenie dało identyczny raport i wszystkie 64 pliki osi czasu.
-- W tym checkoutcie nie było wcześniejszych lokalnych danych ani wag. Pilot,
+- W tej kopii repozytorium nie było wcześniejszych lokalnych danych ani wag. Pilot,
   eksport, 30-epokowy GRU (seed 42) i alarmy odtworzono jako nowe przebiegi
   `ml-rebuilt-20261004`, `sequences-rebuilt-20261004`, `gru-rebuilt-20261004`,
   `alarms-rebuilt-20261004`. Nie są to odzyskane artefakty z 30.09/01.10.
