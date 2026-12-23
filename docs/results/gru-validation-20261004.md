@@ -101,6 +101,6 @@ niezależna kalibracja, zamrożony test końcowy, Qt i sprzęt pozostają do wyk
 
 Weryfikacja kodu: 21 testów diagnostyki/reszt/metryk, 2 testy runnera oraz
 regresja obejmująca 286 zaliczonych testów, 9 pominiętych i 8 podtestów.
-Moduł `test_mqtt_path.py` wyłączono z tej lokalnej regresji; dostępny zestaw
+Moduł `test_mqtt_path.py` wyłączono z lokalnej regresji; ten zestaw testów
 nie potwierdza działania brokera ani Qt na tym komputerze. Eksport wykresów
 sprawdzono przez rzeczywiste wykonanie i ogląd wyników.
