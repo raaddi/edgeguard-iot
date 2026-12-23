@@ -57,7 +57,7 @@ większej liczby wykrytych zdarzeń. Etykiety pozostają poza wejściem modelu.
 
 ## Wykresy
 
-`timelines/` zapisuje pomiary, prognozy, błędy kanałów, polecenia i alarmy.
+W `timelines/` zapisywane są pomiary, prognozy, błędy kanałów, polecenia i alarmy.
 Eksporter PNG pokazuje wszystkie sesje z opóźnieniem oraz normalną sesję o
 najwyższym wyniku. `index.md` zawiera odnośniki do wykresów.
 Na wspólnej osi czasu widać polecenia i odpowiedzi, obie krańcówki, prąd,
